@@ -1,0 +1,104 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "images/sydney.jpg",
+          "description": "A vibrant harbour city known for the iconic Sydney Opera House, the Harbour Bridge and beautiful beaches like Bondi.",
+          "timeZone": "Australia/Sydney"
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "images/melbourne.jpg",
+          "description": "A cultural hub famous for its laneway cafés, street art, heritage trams and diverse food scene.",
+          "timeZone": "Australia/Melbourne"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "images/tokyo.jpg",
+          "description": "A bustling metropolis blending neon-lit skyscrapers, historic shrines and some of the best food in the world.",
+          "timeZone": "Asia/Tokyo"
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "Japan's former capital, known for its classical Buddhist temples, traditional wooden houses and geisha districts.",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "images/rio.jpg",
+          "description": "A lively city set between mountains and sea, famous for Sugarloaf Mountain, Christ the Redeemer and Carnival.",
+          "timeZone": "America/Sao_Paulo"
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "imageUrl": "images/sao-paulo.jpg",
+          "description": "Brazil's largest city, a financial and cultural centre with world-class museums, nightlife and cuisine.",
+          "timeZone": "America/Sao_Paulo"
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Taj Mahal, India",
+      "imageUrl": "images/taj-mahal.jpg",
+      "description": "An ivory-white marble mausoleum in Agra and one of the New Seven Wonders of the World, built as a symbol of love.",
+      "timeZone": "Asia/Kolkata"
+    },
+    {
+      "id": 2,
+      "name": "Buddhist Temples of Chiang Mai, Thailand",
+      "imageUrl": "images/chiang-mai-temple.jpg",
+      "description": "Chiang Mai is home to hundreds of ornate Lanna-style temples with golden chedis, carved gables and peaceful gardens.",
+      "timeZone": "Asia/Bangkok"
+    },
+    {
+      "id": 3,
+      "name": "Kiyomizu-dera, Japan",
+      "imageUrl": "images/kiyomizu-dera.jpg",
+      "description": "A historic hillside temple in Kyoto, famous for its wooden stage and sweeping views of the city at sunset.",
+      "timeZone": "Asia/Tokyo"
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.jpg",
+      "description": "An island known for its turquoise lagoon, soft white sand and luxury overwater bungalows.",
+      "timeZone": "Pacific/Tahiti"
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.jpg",
+      "description": "A famous four-kilometre beach in Rio de Janeiro, lined with palm trees, kiosks and a lively promenade.",
+      "timeZone": "America/Sao_Paulo"
+    },
+    {
+      "id": 3,
+      "name": "Phi Phi Islands, Thailand",
+      "imageUrl": "images/phi-phi.jpg",
+      "description": "Dramatic limestone cliffs rising from crystal-clear emerald water, perfect for snorkelling and island hopping.",
+      "timeZone": "Asia/Bangkok"
+    }
+  ]
+}

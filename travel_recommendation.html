@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderly | Travel Recommendations</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌏</text></svg>">
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="travel_recommendation.html" class="brand">
+      <i class="fa-solid fa-earth-asia"></i> Wanderly
+    </a>
+    <ul class="nav-links">
+      <li><a href="travel_recommendation.html" class="active">Home</a></li>
+      <li><a href="about_us.html">About Us</a></li>
+      <li><a href="contact_us.html">Contact Us</a></li>
+    </ul>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter a destination or keyword (beach, temple, country)">
+      <button type="button" id="btnSearch" class="btn btn-primary">Search</button>
+      <button type="button" id="btnReset" class="btn btn-secondary">Reset</button>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <main class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <section class="intro">
+        <h1>Explore Dream Destinations</h1>
+        <p>
+          Wanderly helps you discover beautiful places around the world. Whether you are
+          looking for sunny beaches, peaceful temples or exciting countries to explore,
+          just type a keyword in the search bar and we will recommend destinations for
+          your next adventure.
+        </p>
+        <a href="contact_us.html" class="btn btn-primary btn-lg">Book Now</a>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.x.com" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </section>
+
+      <!-- Recommendation results are injected here by travel_recommendation.js -->
+      <section id="results" class="results" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
